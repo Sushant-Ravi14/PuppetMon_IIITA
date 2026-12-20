@@ -1,0 +1,40 @@
+# PuppetMon Stream Chaos Proposal
+Game: Bomberman GB
+Platform: Game Boy
+Emulator: SameBoy
+Proposed by: @Sushant-Ravi14
+
+Crowd Control Stream-Effect Proposals
+=====================================
+
+1. Supernova Blast (Max Flame)
+- Viewer Trigger: Chat command `!megablast` or clicking the "Mega Blast" stream overlay button.
+- In-Game Result: Temporarily boosts Bomberman's bomb blast radius to maximum, turning every bomb into a screen-stretching cross explosion that clears bricks fast but easily traps the streamer. Restores the previous flame level when it expires.
+- Conditions & Cooldowns: Allowed only during active stage gameplay (disabled on title screen, menus, password screen, pause, stage-clear, death animations, and game-over). Duration: 15 seconds. Does not stack with itself. Global cooldown: 90 seconds; per-viewer cooldown: 5 minutes.
+
+2. Surprise Bomb Drop
+- Viewer Trigger: Chat command `!dropbomb` or redeeming the "Oops, Bomb!" channel point reward (100 points).
+- In-Game Result: Instantly forces Bomberman to drop a single bomb on his current grid tile, turning a routine dodge into an immediate escape puzzle.
+- Conditions & Cooldowns: Allowed only during active stage gameplay when Bomberman has at least one unused bomb slot and no bomb already occupies his current tile (disabled in menus, pauses, cutscenes, and transitions). Instant effect. Global cooldown: 45 seconds; per-viewer cooldown: 3 minutes.
+
+3. Molasses Curse (Slow Motion)
+- Viewer Trigger: Chat command `!slowmo` or clicking the "Slow Curse" stream overlay button.
+- In-Game Result: Cuts Bomberman's movement speed in half while enemies and bomb timers keep running at normal speed, making blast escapes extra tense. Restores the previous movement speed when the timer ends.
+- Conditions & Cooldowns: Allowed only during active stage gameplay when Bomberman is alive and controllable (disabled on title screen, menus, pauses, and transitions). Duration: 10 seconds. Cannot stack with itself. Global cooldown: 75 seconds; per-viewer cooldown: 4 minutes.
+
+4. Short Fuse
+- Viewer Trigger: Chat command `!shortfuse` or redeeming the "Fast Fuse" channel point reward (150 points).
+- In-Game Result: Halves the detonation timer for all newly placed bombs so chains explode much faster across the arena. Bombs already ticking before activation keep their original timer to avoid unfair instant self-KOs.
+- Conditions & Cooldowns: Allowed only during active stage gameplay (disabled in menus, pauses, boss intros, stage-clear, and game-over). Duration: 15 seconds. Cannot stack with itself. Global cooldown: 90 seconds; per-viewer cooldown: 5 minutes.
+
+5. Guardian Vest (Mercy Save!)
+- Viewer Trigger: Chat command `!shield` or community hype-meter reaching 100% votes within 10 seconds.
+- In-Game Result: Grants Bomberman temporary invincibility against bomb blasts and enemy contact, letting chat rescue the streamer from a cornered trap or clutch a boss fight.
+- Conditions & Cooldowns: Allowed only during active stage gameplay when Bomberman is alive (disabled on title screen, menus, pauses, death animations, and stage transitions). Duration: 8 seconds. Cannot stack while active. Global cooldown: 180 seconds; limited to 2 uses per stage.
+
+General Safety Conditions
+=========================
+- All effects require host approval and must be applied at safe emulator frame boundaries.
+- Active timed effects pause cleanly on the pause screen and cancel/restore previous values on death, stage exit, or reset.
+- Effects must never corrupt SRAM/saves, alter password progression, or permanently modify game state.
+- This is a text-only design proposal and contains no ROM binaries, save files, or game assets.
